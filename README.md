@@ -89,9 +89,7 @@ Enter text: I love this, it works perfectly!
 
 ---
 
-## 📌 Question Answers (Assessment)
-
-**Q2 — Libraries used:**
+**Q — Libraries used:**
 - ✅ Python
 - ✅ NumPy (via scikit-learn)
 - ✅ scikit-learn (TF-IDF, Naive Bayes, train_test_split, metrics)
@@ -99,11 +97,6 @@ Enter text: I love this, it works perfectly!
 - 🔲 TensorFlow / PyTorch (not used here, but have used TensorFlow in final year project)
 - 🔲 OpenAI API (not used here)
 
-**Q3 — ChatGPT / OpenAI API / LangChain / Vector DBs / RAG:**
-- I have used **ChatGPT** as a coding assistant and for learning.
-- In my final year project **FaceVision** (FastAPI + Flutter), I integrated an AI pipeline using Python and deep learning models (OpenCV DNN for face detection, age/gender prediction, image colorization).
-- I built **DrugSure** — a Flutter + Firebase medicine e-commerce app with a **Dialogflow chatbot** integration, which is an NLU-based conversational AI.
-- I have theoretical knowledge of **RAG (Retrieval-Augmented Generation)** and **vector databases** like FAISS and Pinecone, and I'm actively exploring LangChain.
 
 ---
 
